@@ -17,6 +17,9 @@ When adding a project:
 - Add a row to the table in `profile/README.md`: bold linked name, then one or two sentences on what it is, ending
   with a `[▶ …](https://incept5-ai.github.io/<Name>/…)` link when there is something to see or hear. Also update
   the licence sentence under the table, which names each project's licence.
+- Copy the updated `profile/README.md` to `.github-private/profile/README.md` and push that repo too. It is the
+  **members-only** profile (private repo `Incept5-AI/.github-private`, cloned here as `.github-private/`), which
+  replaces GitHub's default "We think you're gonna like it here" welcome that signed-in members otherwise see.
 - Never commit secrets, signing team IDs, device identifiers, model weights or generated media. Put local
   settings in git-ignored files, with a committed `.example` beside each.
 
